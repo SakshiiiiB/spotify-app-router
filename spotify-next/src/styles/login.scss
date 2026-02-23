@@ -1,0 +1,189 @@
+.heading {
+  font-size: 49px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: block;
+}
+
+input {
+  font-size: 16px;
+  height: 48px;
+}
+
+.continue-button {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.login-container {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1e1e1e, #000);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 32px;
+  text-align: center;
+}
+.logo-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+.logo_img {
+  width: 60px;
+  height: auto;
+  margin: 0 auto 24px;
+  display: block;
+}
+
+
+.login-card h1 {
+  font-size: 49px;
+  margin-bottom: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.login-card label {
+  display: block;
+  text-align: left;
+  font-size: 14px;
+  margin-bottom: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.input-error {
+  border: 2px solid #e91429 !important;
+}
+.error-text {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #e91429;
+  font-size: 14px;
+  margin-top: 8px;
+}
+.error-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #e91429;
+  color: #000;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 4px;
+  border: 1px solid #333;
+  background: #121212;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.login-card input:focus {
+  outline: none;
+  border-color: #1db954;
+}
+
+.continue-btn {
+  width: 100%;
+  padding: 14px;
+  background: #1db954;
+  color: black;
+  border: none;
+  border-radius: 999px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 24px;
+}
+
+.continue-btn:hover {
+  transform: scale(1.02);
+}
+
+.divider {
+  margin: 10px 10px;
+  color: white;
+  font-size: 18px;
+
+}
+
+
+
+.social-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 999px;
+  border: 1px solid #444;
+  background: transparent;
+  color: white;
+  margin-bottom: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px; // space between icon & text
+  max-width: 360px;
+  height: 48px;
+  margin: 0 auto 12px auto;
+  font-size: 14px;
+}
+
+
+.social-btn:hover {
+  border-color: white;
+}
+.demo-text {
+  font-size: 14px;
+  color: grey;
+  font-weight: 600;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.signup-text {
+  margin-top: 70px;
+  font-size: 14px;
+  color: gray;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+
+.signup-text a {
+  color: white;
+  font-weight: bold;
+  margin-left: 6px;
+  text-decoration: none;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 24px 16px;
+  }
+
+  .login-card h1 {
+    font-size: 26px;
+  }
+}
